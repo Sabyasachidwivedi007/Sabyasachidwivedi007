@@ -2,7 +2,9 @@
 <h1 align="center">Hi 👋, I'm Sabyasachi Dwivedi</h1>
 
 <h3 align="center">
-  B.Tech CSE (AI & DS) Student at JECRC University | Software Developer | Open Source Contributor
+  B.Tech CSE (AI & DS) Student at JECRC University
+  <br/>
+  Software Developer | Open Source Contributor
 </h3>
 
 <p align="center">
@@ -54,15 +56,19 @@ I'm a Computer Science student specializing in Artificial Intelligence and Data 
 ## 🚀 Featured Projects
 
 ### 1. [PRAMAAN – AI Document Screening System](https://github.com/Sabyasachidwivedi007/ai-document-screening)
+
 AI-assisted document screening system focused on identity verification and document validation.
 
 ### 2. [Digital Citizen Shield](https://github.com/Sabyasachidwivedi007/digital-citizen-shield)
+
 AI-powered platform designed to help identify potential online scams and suspicious messages.
 
 ### 3. [Issue Buddy](https://github.com/Sabyasachidwivedi007/issue-buddy)
+
 AI-powered Jira assistant for summarizing issues and estimating complexity.
 
 ### 4. [HASHHACK](https://github.com/Sabyasachidwivedi007/HASHHACK)
+
 Python-based password security auditing and analysis tool.
 
 ---
@@ -82,12 +88,15 @@ Python-based password security auditing and analysis tool.
 
 ## 🌐 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/sabyasachi-dwivedi-323974313">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Sabyasachidwivedi007">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://x.com/Sabyasachi38648">
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
   </a>
   <a href="https://www.instagram.com/sabyasachi_dwivedi">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
@@ -96,13 +105,17 @@ Python-based password security auditing and analysis tool.
 
 ### 💻 Coding Profiles
 
-- [LeetCode](https://leetcode.com/sabyasachi50853)
-- [Codeforces](https://codeforces.com/profile/sabyasachi_007)
-- [CodeChef](https://www.codechef.com/users/sabya_007)
-- [GeeksforGeeks](https://auth.geeksforgeeks.org/user/prsabyasa4y1u)
-- [HackerRank](https://www.hackerrank.com/pr_sabyasachi_21)
+<p align="center">
+  <a href="https://leetcode.com/sabyasachi50853">LeetCode</a> •
+  <a href="https://codeforces.com/profile/sabyasachi_007">Codeforces</a> •
+  <a href="https://www.codechef.com/users/sabya_007">CodeChef</a> •
+  <a href="https://auth.geeksforgeeks.org/user/prsabyasa4y1u">GeeksforGeeks</a> •
+  <a href="https://www.hackerrank.com/pr_sabyasachi_21">HackerRank</a>
+</p>
 
-📫 **Email:** pr.sabyasachi.2858@gmail.com
+<p align="center">
+  📫 <b>Email:</b> pr.sabyasachi.2858@gmail.com
+</p>
 
 ---
 
